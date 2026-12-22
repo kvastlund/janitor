@@ -39,6 +39,8 @@ util_mirtime pad
 if [ ${#util_packages[@]} -ne 0 ]; then
     # shellcheck disable=SC2068
     paru -S --sudoloop --upgrademenu --bottomup --cleanafter ${util_packages[@]}
+else
+    exit 0
 fi
 
 # Set dependencies
