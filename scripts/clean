@@ -33,11 +33,10 @@ while true; do
 done
 
 if [[ $REPLY =~ ^[Yy]$ ]]; then
-    sudo -E pacdiff -f
+    run0 --setenv=DIFFPROG --setenv=DIFFSEARCHPATH --setenv=MERGEPROG pacdiff -f
 else
-    sudo -E pacdiff
+    run0 --setenv=DIFFPROG --setenv=DIFFSEARCHPATH --setenv=MERGEPROG pacdiff
 fi
-
 
 echo -e "\e[1mLooking for poor little orphans to throw out on the street...\e[0m"
 paru -c

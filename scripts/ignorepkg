@@ -46,7 +46,7 @@ if [[ $pkgs != "$pkgs_original" ]]; then
         [[ $REPLY == "" ]] && break
         echo
         if [[ $REPLY =~ ^[Yy]$ ]]; then
-            sudo sed -i "s/$prefix$pkgs_original/$prefix$pkgs/" "$conf_path"
+            run0 sed -i "s/$prefix$pkgs_original/$prefix$pkgs/" "$conf_path"
             break
         elif [[ $REPLY =~ ^[Nn]$ ]]; then
             break

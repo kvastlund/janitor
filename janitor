@@ -103,11 +103,11 @@ readonly SCRIPTS_PATH
 #======> FUNCTIONS <============================================================
 
 _install() {
-    sudo ln -s "$JANITOR_PATH" /usr/local/bin
+    run0 ln -s "$JANITOR_PATH" /usr/local/bin
 }
 
 _uninstall() {
-    sudo unlink /usr/local/bin/janitor
+    run0 unlink /usr/local/bin/janitor
 }
 
 _opt_error() {

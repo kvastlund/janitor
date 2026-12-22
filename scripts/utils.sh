@@ -198,12 +198,12 @@ util_set_deps() {
 # Arguments:
 #   None.
 # Outputs:
-#   Whatever sudo and rm decides to output.
+#   Whatever run0 and rm decides to output.
 # Returns:
 #   Hopefully 0, i guess.
 #-------------------------------------------------------------------------------
 util_remove_pacman_cache_leftovers() {
-    sudo rm -df /var/cache/pacman/pkg/download-*
+    run0 rm -df /var/cache/pacman/pkg/download-*
 }
 
 #======> DISPLAY MIRRORLIST RETIREVED TIME <====================================
